@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\SQL_Server_2025_Demos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7DF116DE-BCF0-FACA-33DA-D63EA74E4AC8}|..\\Lock after qualification\\Lock after qualification.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Lock after qualification\\00. Lock After Qualification Script.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{266FA89E-B130-EB52-3928-218B6CCCF7DA}|..\\Optimized Locking Demos\\Optimized Locking Demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Optimized Locking Demos\\03. getlocks.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DF116DE-BCF0-FACA-33DA-D63EA74E4AC8}|..\\Lock after qualification\\Lock after qualification.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Lock after qualification\\11. updatefreightpo2.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DF116DE-BCF0-FACA-33DA-D63EA74E4AC8}|..\\Lock after qualification\\Lock after qualification.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Lock after qualification\\10. updatefreightpo1.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DF116DE-BCF0-FACA-33DA-D63EA74E4AC8}|..\\Lock after qualification\\Lock after qualification.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Lock after qualification\\12. enablercsi.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{266FA89E-B130-EB52-3928-218B6CCCF7DA}|..\\Optimized Locking Demos\\Optimized Locking Demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Optimized Locking Demos\\07. showblocking.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7DF116DE-BCF0-FACA-33DA-D63EA74E4AC8}|..\\Lock after qualification\\Lock after qualification.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Lock after qualification\\09. disablercsi.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "03. getlocks.sql - SQLMCT\\JDSQL2025.AdventureWorks2025 (NORTHAMERICA\\jodeardu (168))",
+              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Optimized Locking Demos\\03. getlocks.sql",
+              "RelativeDocumentMoniker": "..\\Optimized Locking Demos\\03. getlocks.sql",
+              "ToolTip": "03. getlocks.sql - SQLMCT\\JDSQL2025.AdventureWorks2025 (NORTHAMERICA\\jodeardu (168))",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-19T19:36:10.032Z",
+              "EditorCaption": " - SQLMCT\\JDSQL2025.AdventureWorks2025 (NORTHAMERICA\\jodeardu (168))"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "12. enablercsi.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (172))",
+              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Lock after qualification\\12. enablercsi.sql",
+              "RelativeDocumentMoniker": "..\\Lock after qualification\\12. enablercsi.sql",
+              "ToolTip": "12. enablercsi.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (172))",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-19T19:35:08.239Z",
+              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (172))"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "07. showblocking.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (170))",
+              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Optimized Locking Demos\\07. showblocking.sql",
+              "RelativeDocumentMoniker": "..\\Optimized Locking Demos\\07. showblocking.sql",
+              "ToolTip": "07. showblocking.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (170))",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-19T19:34:59.717Z",
+              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (170))"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "11. updatefreightpo2.sql - SQLMCT\\JDSQL2025.AdventureWorks2025 (NORTHAMERICA\\jodeardu (150))",
+              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Lock after qualification\\11. updatefreightpo2.sql",
+              "RelativeDocumentMoniker": "..\\Lock after qualification\\11. updatefreightpo2.sql",
+              "ToolTip": "11. updatefreightpo2.sql - SQLMCT\\JDSQL2025.AdventureWorks2025 (NORTHAMERICA\\jodeardu (150))",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-19T19:34:38.125Z",
+              "EditorCaption": " - SQLMCT\\JDSQL2025.AdventureWorks2025 (NORTHAMERICA\\jodeardu (150))"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "10. updatefreightpo1.sql - SQLMCT\\JDSQL2025.AdventureWorks2025 (NORTHAMERICA\\jodeardu (72))",
+              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Lock after qualification\\10. updatefreightpo1.sql",
+              "RelativeDocumentMoniker": "..\\Lock after qualification\\10. updatefreightpo1.sql",
+              "ToolTip": "10. updatefreightpo1.sql - SQLMCT\\JDSQL2025.AdventureWorks2025 (NORTHAMERICA\\jodeardu (72))",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-19T19:34:25.732Z",
+              "EditorCaption": " - SQLMCT\\JDSQL2025.AdventureWorks2025 (NORTHAMERICA\\jodeardu (72))"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "09. disablercsi.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (139))",
+              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Lock after qualification\\09. disablercsi.sql",
+              "RelativeDocumentMoniker": "..\\Lock after qualification\\09. disablercsi.sql",
+              "ToolTip": "09. disablercsi.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (139))",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-19T19:34:10.397Z",
+              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (139))"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "00. Lock After Qualification Script.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (123))",
+              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Lock after qualification\\00. Lock After Qualification Script.sql",
+              "RelativeDocumentMoniker": "..\\Lock after qualification\\00. Lock After Qualification Script.sql",
+              "ToolTip": "00. Lock After Qualification Script.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (123))",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-19T19:34:04.412Z",
+              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (123))"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
