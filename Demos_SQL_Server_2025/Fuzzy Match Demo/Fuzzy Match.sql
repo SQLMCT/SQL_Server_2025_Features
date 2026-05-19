@@ -8,15 +8,28 @@ embedded; and
 (iii) to indemnify, hold harmless, and defend Us and Our suppliers from and against any claims or lawsuits, including attorneys’ fees, that arise or result from the use or distribution of the Sample Code.
 Please note: None of the conditions outlined in the disclaimer above will supercede the terms and conditions contained within the Premier Customer Services Description.
 */			
+
+-- Switch to your database context
 USE AdventureWorks2025;
+GO
+
+-- Check the SQL Server version to ensure it supports the required functions
+SELECT @@VERSION;
+GO
+
+--If needed, set the compatibility level to 170 to access the latest features
+ALTER DATABASE YourDB SET COMPATIBILITY_LEVEL = 170;
+
+-- Enable the preview features if necessary (requires appropriate permissions)
+ALTER DATABASE SCOPED CONFIGURATION
+SET PREVIEW_FEATURES = ON;
 GO
 
  -- Step 1: Create the table
 CREATE TABLE WordPairs (
     WordID INT IDENTITY(1,1) PRIMARY KEY, -- Auto-incrementing ID
     WordUK NVARCHAR(50), -- UK English word
-    WordUS NVARCHAR(50)  -- US English word
-);
+    WordUS NVARCHAR(50)  -- US English word );
 
 -- Step 2: Insert the data
 INSERT INTO WordPairs (WordUK, WordUS) VALUES
@@ -45,7 +58,7 @@ FROM WordPairs
 WHERE EDIT_DISTANCE(WordUK, WordUS) <= 2
 ORDER BY Distance ASC;
 
---EWDIT_DISTANCE_SIMILARITY
+--EDIT_DISTANCE_SIMILARITY
 SELECT WordUK, WordUS, EDIT_DISTANCE_SIMILARITY(WordUK, WordUS) AS Similarity
 FROM WordPairs
 WHERE EDIT_DISTANCE_SIMILARITY(WordUK, WordUS) >=75

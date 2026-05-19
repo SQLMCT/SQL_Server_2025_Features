@@ -3,43 +3,7 @@
   "WorkspaceRootPath": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\SQL_Server_2025_Demos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{103687D9-3812-09F1-BA3A-CB0CFF26493B}|..\\Vector Search demos\\Vector Search demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\Bonus_vector_distance.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{103687D9-3812-09F1-BA3A-CB0CFF26493B}|..\\Vector Search demos\\Vector Search demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\Bonus_recall.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{103687D9-3812-09F1-BA3A-CB0CFF26493B}|..\\Vector Search demos\\Vector Search demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\05_vector_search.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{103687D9-3812-09F1-BA3A-CB0CFF26493B}|..\\Vector Search demos\\Vector Search demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\04_find_relevant_products_proc.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{103687D9-3812-09F1-BA3A-CB0CFF26493B}|..\\Vector Search demos\\Vector Search demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\03_create_vector_index.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{103687D9-3812-09F1-BA3A-CB0CFF26493B}|..\\Vector Search demos\\Vector Search demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\02_embeddingtable.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{103687D9-3812-09F1-BA3A-CB0CFF26493B}|..\\Vector Search demos\\Vector Search demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\01_create_external_model.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{103687D9-3812-09F1-BA3A-CB0CFF26493B}|..\\Vector Search demos\\Vector Search demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\00_e_search_productdescription.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{103687D9-3812-09F1-BA3A-CB0CFF26493B}|..\\Vector Search demos\\Vector Search demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\00_d_enable_preview_features.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{103687D9-3812-09F1-BA3A-CB0CFF26493B}|..\\Vector Search demos\\Vector Search demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\00_c_createft.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{103687D9-3812-09F1-BA3A-CB0CFF26493B}|..\\Vector Search demos\\Vector Search demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\00_b_restore_adventureworks.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{103687D9-3812-09F1-BA3A-CB0CFF26493B}|..\\Vector Search demos\\Vector Search demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\00_a_enablerestapi.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{103687D9-3812-09F1-BA3A-CB0CFF26493B}|..\\Vector Search demos\\Vector Search demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\000_readme_first.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+      "AbsoluteMoniker": "D:0:0:{C06330DB-3B56-7E89-407D-6143E09F344B}|..\\Optimized sp_executesql\\Optimized sp_executesql.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Optimized sp_executesql\\ExecuteSQL_Optimized.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
     }
   ],
   "DocumentGroupContainers": [
@@ -142,145 +106,13 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Bonus_vector_distance.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (77))",
-              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\Bonus_vector_distance.sql",
-              "RelativeDocumentMoniker": "..\\Vector Search demos\\Bonus_vector_distance.sql",
-              "ToolTip": "Bonus_vector_distance.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (77))",
+              "Title": "ExecuteSQL_Optimized.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (54))",
+              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Optimized sp_executesql\\ExecuteSQL_Optimized.sql",
+              "RelativeDocumentMoniker": "..\\Optimized sp_executesql\\ExecuteSQL_Optimized.sql",
+              "ToolTip": "ExecuteSQL_Optimized.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (54))",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-05-19T03:58:21.509Z",
-              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (77))"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Bonus_recall.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (76))",
-              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\Bonus_recall.sql",
-              "RelativeDocumentMoniker": "..\\Vector Search demos\\Bonus_recall.sql",
-              "ToolTip": "Bonus_recall.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (76))",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-05-19T03:58:21.276Z",
-              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (76))"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "05_vector_search.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (75))",
-              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\05_vector_search.sql",
-              "RelativeDocumentMoniker": "..\\Vector Search demos\\05_vector_search.sql",
-              "ToolTip": "05_vector_search.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (75))",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-05-19T03:58:20.974Z",
-              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (75))"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "04_find_relevant_products_proc.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (74))",
-              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\04_find_relevant_products_proc.sql",
-              "RelativeDocumentMoniker": "..\\Vector Search demos\\04_find_relevant_products_proc.sql",
-              "ToolTip": "04_find_relevant_products_proc.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (74))",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-05-19T03:58:20.725Z",
-              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (74))"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "03_create_vector_index.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (73))",
-              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\03_create_vector_index.sql",
-              "RelativeDocumentMoniker": "..\\Vector Search demos\\03_create_vector_index.sql",
-              "ToolTip": "03_create_vector_index.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (73))",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-05-19T03:58:20.5Z",
-              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (73))"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "02_embeddingtable.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (72))",
-              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\02_embeddingtable.sql",
-              "RelativeDocumentMoniker": "..\\Vector Search demos\\02_embeddingtable.sql",
-              "ToolTip": "02_embeddingtable.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (72))",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-05-19T03:58:20.267Z",
-              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (72))"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "01_create_external_model.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (71))",
-              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\01_create_external_model.sql",
-              "RelativeDocumentMoniker": "..\\Vector Search demos\\01_create_external_model.sql",
-              "ToolTip": "01_create_external_model.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (71))",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-05-19T03:58:20.02Z",
-              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (71))"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "00_e_search_productdescription.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (70))",
-              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\00_e_search_productdescription.sql",
-              "RelativeDocumentMoniker": "..\\Vector Search demos\\00_e_search_productdescription.sql",
-              "ToolTip": "00_e_search_productdescription.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (70))",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-05-19T03:58:19.781Z",
-              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (70))"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "00_d_enable_preview_features.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (69))",
-              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\00_d_enable_preview_features.sql",
-              "RelativeDocumentMoniker": "..\\Vector Search demos\\00_d_enable_preview_features.sql",
-              "ToolTip": "00_d_enable_preview_features.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (69))",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-05-19T03:58:19.506Z",
-              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (69))"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "00_c_createft.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (68))",
-              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\00_c_createft.sql",
-              "RelativeDocumentMoniker": "..\\Vector Search demos\\00_c_createft.sql",
-              "ToolTip": "00_c_createft.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (68))",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-05-19T03:58:19.253Z",
-              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (68))"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "00_b_restore_adventureworks.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (67))",
-              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\00_b_restore_adventureworks.sql",
-              "RelativeDocumentMoniker": "..\\Vector Search demos\\00_b_restore_adventureworks.sql",
-              "ToolTip": "00_b_restore_adventureworks.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (67))",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-05-19T03:58:18.949Z",
-              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (67))"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "00_a_enablerestapi.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (63))",
-              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\00_a_enablerestapi.sql",
-              "RelativeDocumentMoniker": "..\\Vector Search demos\\00_a_enablerestapi.sql",
-              "ToolTip": "00_a_enablerestapi.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (63))",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-05-19T03:58:18.556Z",
-              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (63))"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "000_readme_first.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (56))",
-              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\000_readme_first.sql",
-              "RelativeDocumentMoniker": "..\\Vector Search demos\\000_readme_first.sql",
-              "ToolTip": "000_readme_first.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (56))",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2026-05-19T03:58:18.328Z",
-              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (56))"
+              "WhenOpened": "2026-05-19T12:11:53.452Z",
+              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (54))"
             }
           ]
         },
