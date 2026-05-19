@@ -7,6 +7,10 @@
     <Platform Project="?" />
     <Build Project="false" />
   </Project>
+  <Project Path="../AI Demos/AI Demos.ssmssqlproj" Type="4f2e2c19-372f-40d8-9fa7-9d2138c6997a">
+    <Platform Project="?" />
+    <Build Project="false" />
+  </Project>
   <Project Path="../Base64 Encoding and Decoding/Base64 Encoding and Decoding.ssmssqlproj" Type="4f2e2c19-372f-40d8-9fa7-9d2138c6997a">
     <Platform Project="?" />
     <Build Project="false" />

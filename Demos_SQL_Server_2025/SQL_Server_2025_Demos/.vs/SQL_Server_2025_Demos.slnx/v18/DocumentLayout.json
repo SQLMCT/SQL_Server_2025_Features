@@ -3,19 +3,22 @@
   "WorkspaceRootPath": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\SQL_Server_2025_Demos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{103687D9-3812-09F1-BA3A-CB0CFF26493B}|..\\Vector Search demos\\Vector Search demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\AzureOpenAI Demo Script.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+      "AbsoluteMoniker": "D:0:0:{266FA89E-B130-EB52-3928-218B6CCCF7DA}|..\\Optimized Locking Demos\\Optimized Locking Demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Optimized Locking Demos\\00. Optimized Locking script.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{103687D9-3812-09F1-BA3A-CB0CFF26493B}|..\\Vector Search demos\\Vector Search demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\Ollama Demo.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+      "AbsoluteMoniker": "D:0:0:{266FA89E-B130-EB52-3928-218B6CCCF7DA}|..\\Optimized Locking Demos\\Optimized Locking Demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Optimized Locking Demos\\04. updatefreightsmall.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0021052E-8CEF-53D9-4478-431E10F1BDA3}|..\\Misc T-SQL Functions\\Misc T-SQL Functions.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Misc T-SQL Functions\\Misc Functions.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+      "AbsoluteMoniker": "D:0:0:{266FA89E-B130-EB52-3928-218B6CCCF7DA}|..\\Optimized Locking Demos\\Optimized Locking Demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Optimized Locking Demos\\03. getlocks.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CF973B6B-9DD5-F26C-54FB-9EB47092C636}|..\\Product()\\Product().ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Product()\\Product function.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+      "AbsoluteMoniker": "D:0:0:{266FA89E-B130-EB52-3928-218B6CCCF7DA}|..\\Optimized Locking Demos\\Optimized Locking Demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Optimized Locking Demos\\02. disableoptimizedlocking.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{49E7D789-8A55-78AA-67B8-8C30198A2ADA}|..\\REGEX demo\\REGEX demo.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\REGEX demo\\regex.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+      "AbsoluteMoniker": "D:0:0:{266FA89E-B130-EB52-3928-218B6CCCF7DA}|..\\Optimized Locking Demos\\Optimized Locking Demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Optimized Locking Demos\\01. enableadr.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{266FA89E-B130-EB52-3928-218B6CCCF7DA}|..\\Optimized Locking Demos\\Optimized Locking Demos.ssmssqlproj|C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Optimized Locking Demos\\07. showblocking.sql||{B5A506EB-11BE-4782-9A18-21265C2CA0B4}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,63 +27,180 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "DockedWidth": 136,
+          "SelectedChildIndex": 26,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Ollama Demo.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (179))",
-              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\Ollama Demo.sql",
-              "RelativeDocumentMoniker": "..\\Vector Search demos\\Ollama Demo.sql",
-              "ToolTip": "Ollama Demo.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (179))",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2025-11-21T10:32:47.144Z",
-              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (179))"
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{ad3cdaea-21d8-45f3-8c68-eb70412d43c1}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d3f6d160-bb75-4691-a5aa-af47c982b4ea}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{536bfd6b-da53-4fd9-b7ce-3e9cef8e47cc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{582eba31-8dfe-4503-b38c-896040775070}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{ed7d6f85-175b-4b57-9887-71fe8b865fc8}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{956e1b22-878b-499b-ac5c-2705c05370ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34a775a1-a35e-4d56-b0dd-f83927b436ed}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{956e1b22-878b-499b-ac5c-2705c05370ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{956e1b22-878b-499b-ac5c-2705c05370ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{956e1b22-878b-499b-ac5c-2705c05370ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:5:0:{956e1b22-878b-499b-ac5c-2705c05370ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{956e1b22-878b-499b-ac5c-2705c05370ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{69b600ca-607b-4b9e-8d51-1df1ff909b7e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{ed7d6f85-175b-4b57-9887-71fe8b865fc8}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a047504a-286a-4b50-92b0-0becf2724a19}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3fe944b6-1100-492c-8f0f-4b08e65160ed}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbae02c4-3d78-4135-a5d9-9dc0c69c6d5a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{ffdebff4-a341-405a-ae5a-1dcb28d4f5eb}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{ed7d6f85-175b-4b57-9887-71fe8b865fc8}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0c43e0fd-019b-4809-b491-19a187cca2da}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6a07e776-9286-4fac-afeb-65b71198b580}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{edb1f3f0-0e36-4d33-a40d-f4129be87ee4}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "AzureOpenAI Demo Script.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (170))",
-              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Vector Search demos\\AzureOpenAI Demo Script.sql",
-              "RelativeDocumentMoniker": "..\\Vector Search demos\\AzureOpenAI Demo Script.sql",
-              "ToolTip": "AzureOpenAI Demo Script.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (170))",
+              "DocumentIndex": 1,
+              "Title": "04. updatefreightsmall.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (68))",
+              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Optimized Locking Demos\\04. updatefreightsmall.sql",
+              "RelativeDocumentMoniker": "..\\Optimized Locking Demos\\04. updatefreightsmall.sql",
+              "ToolTip": "04. updatefreightsmall.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (68))",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2025-11-21T10:32:43.189Z",
-              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (170))"
+              "WhenOpened": "2026-05-19T04:04:23.586Z",
+              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (68))"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Misc Functions.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (64))",
-              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Misc T-SQL Functions\\Misc Functions.sql",
-              "RelativeDocumentMoniker": "..\\Misc T-SQL Functions\\Misc Functions.sql",
-              "ToolTip": "Misc Functions.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (64))",
+              "Title": "03. getlocks.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (67))",
+              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Optimized Locking Demos\\03. getlocks.sql",
+              "RelativeDocumentMoniker": "..\\Optimized Locking Demos\\03. getlocks.sql",
+              "ToolTip": "03. getlocks.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (67))",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2025-11-21T10:18:18.043Z",
-              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (64))"
+              "WhenOpened": "2026-05-19T04:04:17.001Z",
+              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (67))"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Product function.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (176))",
-              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Product()\\Product function.sql",
-              "RelativeDocumentMoniker": "..\\Product()\\Product function.sql",
-              "ToolTip": "Product function.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (176))",
+              "Title": "02. disableoptimizedlocking.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (65))",
+              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Optimized Locking Demos\\02. disableoptimizedlocking.sql",
+              "RelativeDocumentMoniker": "..\\Optimized Locking Demos\\02. disableoptimizedlocking.sql",
+              "ToolTip": "02. disableoptimizedlocking.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (65))",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2025-11-21T10:17:18.941Z",
-              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (176))"
+              "WhenOpened": "2026-05-19T04:04:15.013Z",
+              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (65))"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "regex.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (131))",
-              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\REGEX demo\\regex.sql",
-              "RelativeDocumentMoniker": "..\\REGEX demo\\regex.sql",
-              "ToolTip": "regex.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (131))",
+              "Title": "01. enableadr.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (63))",
+              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Optimized Locking Demos\\01. enableadr.sql",
+              "RelativeDocumentMoniker": "..\\Optimized Locking Demos\\01. enableadr.sql",
+              "ToolTip": "01. enableadr.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (63))",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
-              "WhenOpened": "2025-11-21T10:16:09.865Z",
-              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (131))"
+              "WhenOpened": "2026-05-19T04:04:11.75Z",
+              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (63))"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "00. Optimized Locking script.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (57))",
+              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Optimized Locking Demos\\00. Optimized Locking script.sql",
+              "RelativeDocumentMoniker": "..\\Optimized Locking Demos\\00. Optimized Locking script.sql",
+              "ToolTip": "00. Optimized Locking script.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (57))",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-05-19T04:03:46.566Z",
+              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (57))"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "07. showblocking.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (56))",
+              "DocumentMoniker": "C:\\Users\\jodeardu\\OneDrive - Microsoft\\SQL_Server_2025\\Demos_SQL_Server_2025\\Optimized Locking Demos\\07. showblocking.sql",
+              "RelativeDocumentMoniker": "..\\Optimized Locking Demos\\07. showblocking.sql",
+              "ToolTip": "07. showblocking.sql - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (56))",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-05-19T04:03:34.397Z",
+              "EditorCaption": " - SQLMCT\\JDSQL2025.master (NORTHAMERICA\\jodeardu (56))"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 427,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{956e1b22-878b-499b-ac5c-2705c05370ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3eb44d79-dda1-4580-b810-0808975173e4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3eb44d79-dda1-4580-b810-0808975173e4}"
             }
           ]
         }

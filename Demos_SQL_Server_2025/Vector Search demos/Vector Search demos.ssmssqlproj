@@ -1,0 +1,108 @@
+<?xml version="1.0"?>
+<SqlWorkbenchSqlProject xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Name="Vector Search demos">
+  <Items>
+    <LogicalFolder Name="Connections" Type="2" Sorted="true">
+      <Items>
+        <ConnectionNode Name="SQLMCT\JDSQL2025:NORTHAMERICA\jodeardu">
+          <Created>2025-11-19T05:40:05.3932186-05:00</Created>
+          <Type>SQL</Type>
+          <Server>SQLMCT\JDSQL2025</Server>
+          <UserName />
+          <Authentication>Windows Authentication</Authentication>
+          <InitialDB />
+          <LoginTimeout>15</LoginTimeout>
+          <TrustServerCertificate>True</TrustServerCertificate>
+          <EncryptionOption>True</EncryptionOption>
+          <ExecutionTimeout>0</ExecutionTimeout>
+          <ConnectionProtocol>NotSpecified</ConnectionProtocol>
+          <ApplicationName>Microsoft SQL Server Management Studio - Query</ApplicationName>
+        </ConnectionNode>
+      </Items>
+    </LogicalFolder>
+    <LogicalFolder Name="Queries" Type="0" Sorted="true">
+      <Items>
+        <FileNode Name="00_a_enablerestapi.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:SQLMCT\JDSQL2025:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>SQLMCT\JDSQL2025</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>00_a_enablerestapi.sql</FullPath>
+        </FileNode>
+        <FileNode Name="00_b_restore_adventureworks.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:SQLMCT\JDSQL2025:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>SQLMCT\JDSQL2025</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>00_b_restore_adventureworks.sql</FullPath>
+        </FileNode>
+        <FileNode Name="00_c_createft.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:SQLMCT\JDSQL2025:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>SQLMCT\JDSQL2025</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>00_c_createft.sql</FullPath>
+        </FileNode>
+        <FileNode Name="00_d_enable_preview_features.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:SQLMCT\JDSQL2025:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>SQLMCT\JDSQL2025</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>00_d_enable_preview_features.sql</FullPath>
+        </FileNode>
+        <FileNode Name="00_e_search_productdescription.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:SQLMCT\JDSQL2025:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>SQLMCT\JDSQL2025</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>00_e_search_productdescription.sql</FullPath>
+        </FileNode>
+        <FileNode Name="000_readme_first.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:SQLMCT\JDSQL2025:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>SQLMCT\JDSQL2025</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>000_readme_first.sql</FullPath>
+        </FileNode>
+        <FileNode Name="01_create_external_model.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:SQLMCT\JDSQL2025:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>SQLMCT\JDSQL2025</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>01_create_external_model.sql</FullPath>
+        </FileNode>
+        <FileNode Name="02_embeddingtable.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:SQLMCT\JDSQL2025:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>SQLMCT\JDSQL2025</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>02_embeddingtable.sql</FullPath>
+        </FileNode>
+        <FileNode Name="03_create_vector_index.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:SQLMCT\JDSQL2025:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>SQLMCT\JDSQL2025</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>03_create_vector_index.sql</FullPath>
+        </FileNode>
+        <FileNode Name="04_find_relevant_products_proc.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:SQLMCT\JDSQL2025:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>SQLMCT\JDSQL2025</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>04_find_relevant_products_proc.sql</FullPath>
+        </FileNode>
+        <FileNode Name="05_vector_search.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:SQLMCT\JDSQL2025:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>SQLMCT\JDSQL2025</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>05_vector_search.sql</FullPath>
+        </FileNode>
+        <FileNode Name="Bonus_recall.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:SQLMCT\JDSQL2025:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>SQLMCT\JDSQL2025</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>Bonus_recall.sql</FullPath>
+        </FileNode>
+        <FileNode Name="Bonus_vector_distance.sql">
+          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:SQLMCT\JDSQL2025:True</AssociatedConnectionMoniker>
+          <AssociatedConnSrvName>SQLMCT\JDSQL2025</AssociatedConnSrvName>
+          <AssociatedConnUserName />
+          <FullPath>Bonus_vector_distance.sql</FullPath>
+        </FileNode>
+      </Items>
+    </LogicalFolder>
+    <LogicalFolder Name="Miscellaneous" Type="3" Sorted="true">
+      <Items />
+    </LogicalFolder>
+  </Items>
+</SqlWorkbenchSqlProject>
