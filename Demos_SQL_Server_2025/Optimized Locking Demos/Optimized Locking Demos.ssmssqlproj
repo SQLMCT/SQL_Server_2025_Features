@@ -27,17 +27,17 @@
           <AssociatedConnUserName />
           <FullPath>00. Optimized Locking script.sql</FullPath>
         </FileNode>
-        <FileNode Name="01. enableadr.sql">
+        <FileNode Name="01. enable_settings.sql">
           <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:SQLMCT\JDSQL2025:True</AssociatedConnectionMoniker>
           <AssociatedConnSrvName>SQLMCT\JDSQL2025</AssociatedConnSrvName>
           <AssociatedConnUserName />
-          <FullPath>01. enableadr.sql</FullPath>
+          <FullPath>01. enable_settings.sql</FullPath>
         </FileNode>
-        <FileNode Name="02. disableoptimizedlocking.sql">
+        <FileNode Name="02_Row_Version.sql">
           <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:SQLMCT\JDSQL2025:True</AssociatedConnectionMoniker>
           <AssociatedConnSrvName>SQLMCT\JDSQL2025</AssociatedConnSrvName>
           <AssociatedConnUserName />
-          <FullPath>02. disableoptimizedlocking.sql</FullPath>
+          <FullPath>02_Row_Version.sql</FullPath>
         </FileNode>
         <FileNode Name="03. getlocks.sql">
           <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:SQLMCT\JDSQL2025:True</AssociatedConnectionMoniker>
@@ -68,12 +68,6 @@
           <AssociatedConnSrvName>SQLMCT\JDSQL2025</AssociatedConnSrvName>
           <AssociatedConnUserName />
           <FullPath>07. showblocking.sql</FullPath>
-        </FileNode>
-        <FileNode Name="08. enableoptimizedlocking.sql">
-          <AssociatedConnectionMoniker>8c91a03d-f9b4-46c0-a305-b5dcc79ff907:SQLMCT\JDSQL2025:True</AssociatedConnectionMoniker>
-          <AssociatedConnSrvName>SQLMCT\JDSQL2025</AssociatedConnSrvName>
-          <AssociatedConnUserName />
-          <FullPath>08. enableoptimizedlocking.sql</FullPath>
         </FileNode>
       </Items>
     </LogicalFolder>

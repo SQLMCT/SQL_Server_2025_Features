@@ -18,7 +18,7 @@ SELECT @@VERSION;
 GO
 
 --If needed, set the compatibility level to 170 to access the latest features
-ALTER DATABASE YourDB SET COMPATIBILITY_LEVEL = 170;
+ALTER DATABASE AdventureWorks2025 SET COMPATIBILITY_LEVEL = 170;
 
 -- Enable the preview features if necessary (requires appropriate permissions)
 ALTER DATABASE SCOPED CONFIGURATION
@@ -29,7 +29,8 @@ GO
 CREATE TABLE WordPairs (
     WordID INT IDENTITY(1,1) PRIMARY KEY, -- Auto-incrementing ID
     WordUK NVARCHAR(50), -- UK English word
-    WordUS NVARCHAR(50)  -- US English word );
+    WordUS NVARCHAR(50)  -- US English word 
+    );
 
 -- Step 2: Insert the data
 INSERT INTO WordPairs (WordUK, WordUS) VALUES

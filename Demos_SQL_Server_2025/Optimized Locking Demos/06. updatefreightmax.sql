@@ -11,6 +11,7 @@ Please note: None of the conditions outlined in the disclaimer above will superc
 USE AdventureWorks2025;
 GO
 -- Update the highest salesorderid
+BEGIN TRANSACTION UpdateMaxFrieght
 DECLARE @maxsalesorderid INT;
 SELECT @maxsalesorderid = MAX(SalesOrderID) FROM Sales.SalesOrderHeader;
 BEGIN TRAN
@@ -19,5 +20,5 @@ SET Freight = Freight * .10
 WHERE SalesOrderID = @maxsalesorderid;
 GO
 
--- Rollback the transaction when needed
---ROLLBACK TRAN
+--	Rollback the transaction when needed
+--	ROLLBACK TRAN

@@ -11,6 +11,7 @@ Please note: None of the conditions outlined in the disclaimer above will superc
 USE AdventureWorks2025;
 GO
 -- Run this batch first to update 10000 rows
+BEGIN TRANSACTION UpdateBigFrieght
 DECLARE @minsalesorderid INT;
 SELECT @minsalesorderid = MIN(SalesOrderID) FROM Sales.SalesOrderHeader;
 BEGIN TRAN
@@ -20,4 +21,4 @@ WHERE SalesOrderID <= @minsalesorderid + 10000;
 GO
 
 -- Rollback the transaction when needed
---ROLLBACK TRAN
+-- ROLLBACK TRAN
